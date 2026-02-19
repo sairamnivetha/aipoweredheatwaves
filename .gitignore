@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pickle
+*.pkl
+*.db
+*.sqlite3
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+.cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
